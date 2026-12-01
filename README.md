@@ -43,3 +43,8 @@
 > [Exercise 1: My School Bag](q2/exercise2_1.py)
 
 > [Exercise 2: Travel Destination Manager](q2/exercise2_2.py) 
+
+##### List Methods
+> [Problem 1: Science Club Supply Organizer](q2/exercise3_1.py)
+
+> [Problem 2: Classroom Attendance Counter](q2/exercise3_2.py)
